@@ -1,0 +1,1434 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shobuj Hospital</title>
+    <meta name="description"
+        content="Specialist doctors, diagnostic tests with visible prices, and 24-hour emergency care.">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/output.css">
+</head>
+
+<body>
+    <a href="#main"
+        class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 transition duration-300">Skip
+        to content</a>
+    <div class="bg-forest text-xs text-primary-100">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-2">
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-1"><a href="tel:+8801700000111"
+                    class="inline-flex items-center gap-2 font-semibold text-white transition duration-300 hover:text-primary-200"><span
+                        class="size-2 animate-pulse rounded-full bg-red-500"></span>Emergency 24/7: +880
+                    1700-000111</a><a href="tel:+8801700000222"
+                    class="hidden items-center gap-2 transition duration-300 hover:text-white sm:inline-flex"><i
+                        class="fa-solid fa-phone"></i>Serial: +880 1700-000222</a></div>
+            <div class="hidden items-center gap-5 md:flex"><span class="inline-flex items-center gap-2"><i
+                        class="fa-solid fa-clock"></i>OPD Sat – Thu, 9:00 AM – 9:00 PM</span><a
+                    href="pages/contact.html"
+                    class="inline-flex items-center gap-2 transition duration-300 hover:text-white"><i
+                        class="fa-solid fa-location-dot"></i>Get directions</a></div>
+        </div>
+    </div>
+    <header id="site-header" class="sticky top-0 z-50 border-b border-gray-200 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-center justify-between gap-4 py-3 lg:flex-nowrap"><a href="index.html"
+                    class="flex items-center gap-3"><img src="assets/images/logo-mark.svg" alt="" class="size-11"><span
+                        class="leading-tight"><span class="block text-xl font-extrabold text-ink">Shobuj</span><span
+                            class="block text-[11px] font-bold uppercase tracking-widest text-primary-600">Hospital
+                            &amp; Diagnostic</span></span></a><button type="button"
+                    class="hs-collapse-toggle grid size-11 place-items-center rounded-lg bg-primary-50 text-ink lg:hidden"
+                    id="nav-toggle" aria-expanded="false" aria-controls="main-nav" data-hs-collapse="#main-nav"
+                    aria-label="Toggle navigation"><span class="hs-collapse-open:hidden"><i
+                            class="fa-solid fa-bars"></i></span><span class="hidden hs-collapse-open:block"><i
+                            class="fa-solid fa-xmark"></i></span></button>
+                <div id="main-nav"
+                    class="hs-collapse hidden basis-full grow transition-all duration-300 max-lg:overflow-hidden lg:block lg:grow-0 lg:basis-auto">
+                    <ul class="flex flex-col gap-1 pb-3 pt-3 lg:flex-row lg:items-center lg:gap-0 lg:pb-0 lg:pt-0">
+                        <li><a href="index.html"
+                                class="block rounded-lg px-4 lg:px-3 xl:px-4 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600">Home</a>
+                        </li>
+                        <li><a href="pages/doctors.html"
+                                class="block rounded-lg px-4 lg:px-3 xl:px-4 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600">Doctors</a>
+                        </li>
+                        <li data-dd-group data-open="false" class="group relative"><button type="button" data-dd
+                                aria-expanded="false"
+                                class="flex w-full items-center justify-between gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600 lg:w-auto lg:px-3 xl:px-4">Departments<span
+                                    class="text-[10px]"><i class="fa-solid fa-chevron-down"></i></span></button>
+                            <div data-dd-panel
+                                class="hidden pl-3 lg:invisible lg:absolute lg:left-0 lg:top-full lg:block lg:min-w-72 lg:translate-y-2 lg:pl-0 lg:pt-2 lg:opacity-0 lg:transition lg:duration-300 lg:group-hover:visible lg:group-hover:translate-y-0 lg:group-hover:opacity-100 lg:group-data-[open=true]:visible lg:group-data-[open=true]:translate-y-0 lg:group-data-[open=true]:opacity-100">
+                                <div class="rounded-xl bg-white p-2 lg:ring-1 lg:ring-gray-200 lg:shadow-xl"><a
+                                        href="pages/department-medicine.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-stethoscope"></i></span>Medicine</a><a
+                                        href="pages/department-gynae.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-person-pregnant"></i></span>Gynaecology &amp;
+                                        Obstetrics</a><a href="pages/department-ortho.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-bone"></i></span>Orthopaedics</a><a
+                                        href="pages/department-ent.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-ear-listen"></i></span>ENT</a><a
+                                        href="pages/department-pain.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-hand-holding-medical"></i></span>Pain Medicine</a><a
+                                        href="pages/department-radiology.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-x-ray"></i></span>Radiology &amp; Imaging</a><a
+                                        href="pages/department-lab.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-vial"></i></span>Laboratory</a><a
+                                        href="pages/departments.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-grip"></i></span>All departments</a></div>
+                            </div>
+                        </li>
+                        <li data-dd-group data-open="false" class="group relative"><button type="button" data-dd
+                                aria-expanded="false"
+                                class="flex w-full items-center justify-between gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600 lg:w-auto lg:px-3 xl:px-4">Diagnostics<span
+                                    class="text-[10px]"><i class="fa-solid fa-chevron-down"></i></span></button>
+                            <div data-dd-panel
+                                class="hidden pl-3 lg:invisible lg:absolute lg:left-0 lg:top-full lg:block lg:min-w-72 lg:translate-y-2 lg:pl-0 lg:pt-2 lg:opacity-0 lg:transition lg:duration-300 lg:group-hover:visible lg:group-hover:translate-y-0 lg:group-hover:opacity-100 lg:group-data-[open=true]:visible lg:group-data-[open=true]:translate-y-0 lg:group-data-[open=true]:opacity-100">
+                                <div class="rounded-xl bg-white p-2 lg:ring-1 lg:ring-gray-200 lg:shadow-xl"><a
+                                        href="pages/diagnostics.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-vials"></i></span>Test prices</a><a
+                                        href="pages/packages.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-box-open"></i></span>Health packages</a><a
+                                        href="pages/home-collection.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-house-medical"></i></span>Home sample collection</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li data-dd-group data-open="false" class="group relative"><button type="button" data-dd
+                                aria-expanded="false"
+                                class="flex w-full items-center justify-between gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600 lg:w-auto lg:px-3 xl:px-4">Care<span
+                                    class="text-[10px]"><i class="fa-solid fa-chevron-down"></i></span></button>
+                            <div data-dd-panel
+                                class="hidden pl-3 lg:invisible lg:absolute lg:left-0 lg:top-full lg:block lg:min-w-72 lg:translate-y-2 lg:pl-0 lg:pt-2 lg:opacity-0 lg:transition lg:duration-300 lg:group-hover:visible lg:group-hover:translate-y-0 lg:group-hover:opacity-100 lg:group-data-[open=true]:visible lg:group-data-[open=true]:translate-y-0 lg:group-data-[open=true]:opacity-100">
+                                <div class="rounded-xl bg-white p-2 lg:ring-1 lg:ring-gray-200 lg:shadow-xl"><a
+                                        href="pages/emergency.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-truck-medical"></i></span>Emergency &amp;
+                                        ambulance</a><a href="pages/beds.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-bed-pulse"></i></span>Beds &amp; cabins</a><a
+                                        href="pages/services.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-list-check"></i></span>All services</a></div>
+                            </div>
+                        </li>
+                        <li data-dd-group data-open="false" class="group relative"><button type="button" data-dd
+                                aria-expanded="false"
+                                class="flex w-full items-center justify-between gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600 lg:w-auto lg:px-3 xl:px-4">About<span
+                                    class="text-[10px]"><i class="fa-solid fa-chevron-down"></i></span></button>
+                            <div data-dd-panel
+                                class="hidden pl-3 lg:invisible lg:absolute lg:right-0 lg:top-full lg:block lg:min-w-72 lg:translate-y-2 lg:pl-0 lg:pt-2 lg:opacity-0 lg:transition lg:duration-300 lg:group-hover:visible lg:group-hover:translate-y-0 lg:group-hover:opacity-100 lg:group-data-[open=true]:visible lg:group-data-[open=true]:translate-y-0 lg:group-data-[open=true]:opacity-100">
+                                <div class="rounded-xl bg-white p-2 lg:ring-1 lg:ring-gray-200 lg:shadow-xl"><a
+                                        href="pages/about.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-hospital"></i></span>About us</a><a
+                                        href="pages/licences.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-certificate"></i></span>Licences</a><a
+                                        href="pages/gallery.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-images"></i></span>Gallery</a><a
+                                        href="pages/insights.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-lightbulb"></i></span>Health tips</a><a
+                                        href="pages/careers.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-briefcase-medical"></i></span>Careers</a><a
+                                        href="pages/feedback.html"
+                                        class="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600"><span
+                                            class="grid size-8 place-items-center rounded-md bg-primary-50 text-xs text-primary-600"><i
+                                                class="fa-solid fa-comment-dots"></i></span>Feedback</a></div>
+                            </div>
+                        </li>
+                        <li><a href="pages/contact.html"
+                                class="block rounded-lg px-4 lg:px-3 xl:px-4 py-2.5 text-sm font-semibold text-ink transition duration-300 hover:bg-primary-50 hover:text-primary-600">Contact</a>
+                        </li>
+                        <li class="pt-3 lg:ml-3 lg:pt-0"><a href="pages/serial.html"
+                                class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-primary-600 text-white hover:bg-primary-700 w-full lg:w-auto"><i
+                                    class="fa-solid fa-ticket"></i>Take serial</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main id="main">
+        <section class="relative overflow-hidden bg-gradient-to-br from-forest via-deep to-primary-700">
+            <div
+                class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid items-center gap-12 py-14 lg:grid-cols-[1.05fr_1fr] lg:py-24">
+                <div><span
+                        class="inline-flex items-center gap-2 rounded-md bg-white/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-white"><span
+                            class="size-2 animate-pulse rounded-full bg-primary-200"></span>Open today · Emergency
+                        24/7</span>
+                    <h1 class="mt-6 text-4xl font-extrabold leading-[1.1] text-white sm:text-5xl lg:text-6xl">Specialist
+                        care, clear prices, and your serial in minutes.</h1>
+                    <p class="mt-6 max-w-xl text-base text-primary-100 sm:text-lg">Consult experienced doctors, get
+                        tested in our own laboratory and imaging centre, and stay close to home when it matters most.
+                    </p>
+                    <form action="pages/doctors.html" method="get"
+                        class="mt-8 flex max-w-xl flex-col gap-2 rounded-xl bg-white p-2 sm:flex-row"><label
+                            class="relative flex-1"><span class="sr-only">Search</span><span
+                                class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"><i
+                                    class="fa-solid fa-magnifying-glass"></i></span><input type="search" name="q"
+                                placeholder="Search doctor, department or test"
+                                class="block w-full rounded-lg border-0 py-3.5 pl-11 pr-4 text-sm text-ink placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-500 transition duration-300"></label><button
+                            type="submit"
+                            class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-primary-600 text-white hover:bg-primary-700">Search</button>
+                    </form>
+                    <div class="mt-6 flex flex-wrap gap-3"><a href="pages/serial.html"
+                            class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-white text-forest hover:bg-primary-100"><i
+                                class="fa-solid fa-ticket"></i>Take serial</a><a href="tel:+8801700000111"
+                            class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 border-2 border-white/40 text-white hover:bg-white hover:text-forest"><i
+                                class="fa-solid fa-phone-volume"></i>Call emergency</a></div>
+                    <div class="mt-10 grid max-w-lg grid-cols-3 gap-6 border-t border-white/15 pt-8">
+                        <div>
+                            <p class="text-3xl font-extrabold text-white">24/7</p>
+                            <p class="mt-1 text-xs text-primary-200">Emergency and ambulance</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-extrabold text-white">500+</p>
+                            <p class="mt-1 text-xs text-primary-200">Tests with listed prices</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-extrabold text-white">7</p>
+                            <p class="mt-1 text-xs text-primary-200">Specialist departments</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="relative overflow-hidden row-span-2 min-h-[22rem] rounded-xl"><img
+                            src="https://images.unsplash.com/photo-1648224395277-052c8108efa3?auto=format&fit=crop&w=800&q=75&h=1100"
+                            alt="Hospital ward" loading="lazy" class="size-full object-cover">
+                        <div
+                            class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                        </div>
+                    </div>
+                    <div class="relative overflow-hidden min-h-40 rounded-xl"><img
+                            src="https://images.unsplash.com/photo-1638202993928-7267aad84c31?auto=format&fit=crop&w=600&q=75&h=520"
+                            alt="Doctor" loading="lazy" class="size-full object-cover">
+                        <div
+                            class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                        </div>
+                    </div>
+                    <div class="relative overflow-hidden min-h-40 rounded-xl"><img
+                            src="https://images.unsplash.com/photo-1697192156499-d85cfe1452c0?auto=format&fit=crop&w=600&q=75&h=520"
+                            alt="Laboratory" loading="lazy" class="size-full object-cover">
+                        <div
+                            class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12"><span
+                        class="inline-flex items-center gap-2 rounded-md bg-primary-50 text-primary-700 px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                            class="size-2 rounded-full bg-primary-500"></span>What do you need today?</span>
+                    <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl">Everything you came
+                        for, in one tap</h2>
+                </div>
+                <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"><a href="pages/serial.html"
+                        class="group flex items-start gap-4 p-6 rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"><span
+                            class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600 transition duration-300 group-hover:bg-primary-600 group-hover:text-white"><i
+                                class="fa-solid fa-ticket"></i></span><span><span
+                                class="block text-lg font-bold text-ink">Doctor serial</span><span
+                                class="mt-1 block text-sm">Choose a doctor and get a serial number by
+                                phone.</span></span></a><a href="pages/diagnostics.html"
+                        class="group flex items-start gap-4 p-6 rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"><span
+                            class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600 transition duration-300 group-hover:bg-primary-600 group-hover:text-white"><i
+                                class="fa-solid fa-vials"></i></span><span><span
+                                class="block text-lg font-bold text-ink">Test price list</span><span
+                                class="mt-1 block text-sm">See price, fasting and report time before you
+                                come.</span></span></a><a href="pages/home-collection.html"
+                        class="group flex items-start gap-4 p-6 rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"><span
+                            class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600 transition duration-300 group-hover:bg-primary-600 group-hover:text-white"><i
+                                class="fa-solid fa-house-medical"></i></span><span><span
+                                class="block text-lg font-bold text-ink">Home sample collection</span><span
+                                class="mt-1 block text-sm">A technician comes to your home for blood and urine
+                                tests.</span></span></a><a href="pages/emergency.html"
+                        class="group flex items-start gap-4 p-6 rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"><span
+                            class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600 transition duration-300 group-hover:bg-primary-600 group-hover:text-white"><i
+                                class="fa-solid fa-truck-medical"></i></span><span><span
+                                class="block text-lg font-bold text-ink">Emergency &amp; ambulance</span><span
+                                class="mt-1 block text-sm">Doctors and ambulance ready day and
+                                night.</span></span></a><a href="pages/beds.html"
+                        class="group flex items-start gap-4 p-6 rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"><span
+                            class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600 transition duration-300 group-hover:bg-primary-600 group-hover:text-white"><i
+                                class="fa-solid fa-bed-pulse"></i></span><span><span
+                                class="block text-lg font-bold text-ink">Beds &amp; cabins</span><span
+                                class="mt-1 block text-sm">Ward and cabin rates from ৳800 per day.</span></span></a><a
+                        href="pages/packages.html"
+                        class="group flex items-start gap-4 p-6 rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"><span
+                            class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600 transition duration-300 group-hover:bg-primary-600 group-hover:text-white"><i
+                                class="fa-solid fa-box-open"></i></span><span><span
+                                class="block text-lg font-bold text-ink">Health packages</span><span
+                                class="mt-1 block text-sm">Delivery, check-up and care packages at fixed
+                                prices.</span></span></a></div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24 bg-primary-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12 mx-auto text-center"><span
+                        class="inline-flex items-center gap-2 rounded-md bg-primary-50 text-primary-700 px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                            class="size-2 rounded-full bg-primary-500"></span>Not sure where to start?</span>
+                    <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl">Pick what you are
+                        feeling</h2>
+                    <p class="mt-4 text-base">We will take you to the right department.</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-3"><a href="pages/department-medicine.html"
+                        class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-bold text-ink ring-1 ring-gray-200 transition duration-300 hover:bg-forest hover:text-white hover:ring-forest"><span
+                            class="text-primary-600"><i class="fa-solid fa-temperature-high"></i></span>Fever &amp;
+                        cold</a><a href="pages/department-medicine.html"
+                        class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-bold text-ink ring-1 ring-gray-200 transition duration-300 hover:bg-forest hover:text-white hover:ring-forest"><span
+                            class="text-primary-600"><i class="fa-solid fa-droplet"></i></span>Diabetes, thyroid,
+                        BP</a><a href="pages/department-gynae.html"
+                        class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-bold text-ink ring-1 ring-gray-200 transition duration-300 hover:bg-forest hover:text-white hover:ring-forest"><span
+                            class="text-primary-600"><i class="fa-solid fa-person-pregnant"></i></span>Pregnancy &amp;
+                        women's health</a><a href="pages/department-ortho.html"
+                        class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-bold text-ink ring-1 ring-gray-200 transition duration-300 hover:bg-forest hover:text-white hover:ring-forest"><span
+                            class="text-primary-600"><i class="fa-solid fa-bone"></i></span>Bone, joint, fracture</a><a
+                        href="pages/department-ent.html"
+                        class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-bold text-ink ring-1 ring-gray-200 transition duration-300 hover:bg-forest hover:text-white hover:ring-forest"><span
+                            class="text-primary-600"><i class="fa-solid fa-ear-listen"></i></span>Ear, nose,
+                        throat</a><a href="pages/department-pain.html"
+                        class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-bold text-ink ring-1 ring-gray-200 transition duration-300 hover:bg-forest hover:text-white hover:ring-forest"><span
+                            class="text-primary-600"><i class="fa-solid fa-hand-holding-medical"></i></span>Back, neck,
+                        long-term pain</a><a href="pages/emergency.html"
+                        class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-bold text-ink ring-1 ring-gray-200 transition duration-300 hover:bg-forest hover:text-white hover:ring-forest"><span
+                            class="text-primary-600"><i class="fa-solid fa-truck-medical"></i></span>Emergency</a></div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12"><span
+                        class="inline-flex items-center gap-2 rounded-md bg-primary-50 text-primary-700 px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                            class="size-2 rounded-full bg-primary-500"></span>Departments</span>
+                    <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl">Specialist care for
+                        the whole family</h2>
+                </div>
+                <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3"><a href="pages/department-medicine.html"
+                        class="group overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500">
+                        <div class="relative overflow-hidden aspect-[16/10]"><img
+                                src="https://images.unsplash.com/photo-1631558554184-319c88f4f8a4?auto=format&fit=crop&w=700&q=75&h=440"
+                                alt="Medicine" loading="lazy"
+                                class="size-full object-cover transition duration-500 group-hover:scale-105">
+                            <div
+                                class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-4"><span
+                                    class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600"><i
+                                        class="fa-solid fa-stethoscope"></i></span>
+                                <h3 class="text-xl leading-snug">Medicine</h3>
+                            </div>
+                            <p class="mt-4 line-clamp-2 text-sm">Fever, diabetes, thyroid, blood pressure, heart and
+                                chest problems, and long-term illness follow-up.</p><span
+                                class="mt-4 inline-flex items-center gap-2 text-sm font-bold text-primary-600">View
+                                department <i
+                                    class="fa-solid fa-arrow-right transition duration-300 group-hover:translate-x-1"></i></span>
+                        </div>
+                    </a><a href="pages/department-gynae.html"
+                        class="group overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500">
+                        <div class="relative overflow-hidden aspect-[16/10]"><img
+                                src="https://images.unsplash.com/photo-1676313030076-4ac0b37050fd?auto=format&fit=crop&w=700&q=75&h=440"
+                                alt="Gynaecology &amp; Obstetrics" loading="lazy"
+                                class="size-full object-cover transition duration-500 group-hover:scale-105">
+                            <div
+                                class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-4"><span
+                                    class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600"><i
+                                        class="fa-solid fa-person-pregnant"></i></span>
+                                <h3 class="text-xl leading-snug">Gynaecology &amp; Obstetrics</h3>
+                            </div>
+                            <p class="mt-4 line-clamp-2 text-sm">Antenatal check-ups, normal and caesarean delivery,
+                                women's health and family planning under one roof.</p><span
+                                class="mt-4 inline-flex items-center gap-2 text-sm font-bold text-primary-600">View
+                                department <i
+                                    class="fa-solid fa-arrow-right transition duration-300 group-hover:translate-x-1"></i></span>
+                        </div>
+                    </a><a href="pages/department-ortho.html"
+                        class="group overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500">
+                        <div class="relative overflow-hidden aspect-[16/10]"><img
+                                src="https://images.unsplash.com/photo-1770836037220-8848299e6b42?auto=format&fit=crop&w=700&q=75&h=440"
+                                alt="Orthopaedics" loading="lazy"
+                                class="size-full object-cover transition duration-500 group-hover:scale-105">
+                            <div
+                                class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-4"><span
+                                    class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600"><i
+                                        class="fa-solid fa-bone"></i></span>
+                                <h3 class="text-xl leading-snug">Orthopaedics</h3>
+                            </div>
+                            <p class="mt-4 line-clamp-2 text-sm">Fractures, joint and spine problems, sports injuries
+                                and post-operative rehabilitation.</p><span
+                                class="mt-4 inline-flex items-center gap-2 text-sm font-bold text-primary-600">View
+                                department <i
+                                    class="fa-solid fa-arrow-right transition duration-300 group-hover:translate-x-1"></i></span>
+                        </div>
+                    </a><a href="pages/department-ent.html"
+                        class="group overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500">
+                        <div class="relative overflow-hidden aspect-[16/10]"><img
+                                src="https://images.unsplash.com/photo-1758691461513-88a0aef72160?auto=format&fit=crop&w=700&q=75&h=440"
+                                alt="ENT" loading="lazy"
+                                class="size-full object-cover transition duration-500 group-hover:scale-105">
+                            <div
+                                class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-4"><span
+                                    class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600"><i
+                                        class="fa-solid fa-ear-listen"></i></span>
+                                <h3 class="text-xl leading-snug">ENT</h3>
+                            </div>
+                            <p class="mt-4 line-clamp-2 text-sm">Ear, nose and throat care for children and adults, from
+                                infections to minor procedures.</p><span
+                                class="mt-4 inline-flex items-center gap-2 text-sm font-bold text-primary-600">View
+                                department <i
+                                    class="fa-solid fa-arrow-right transition duration-300 group-hover:translate-x-1"></i></span>
+                        </div>
+                    </a><a href="pages/department-pain.html"
+                        class="group overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500">
+                        <div class="relative overflow-hidden aspect-[16/10]"><img
+                                src="https://images.unsplash.com/photo-1761971975724-31001b4de0bf?auto=format&fit=crop&w=700&q=75&h=440"
+                                alt="Pain Medicine" loading="lazy"
+                                class="size-full object-cover transition duration-500 group-hover:scale-105">
+                            <div
+                                class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-4"><span
+                                    class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600"><i
+                                        class="fa-solid fa-hand-holding-medical"></i></span>
+                                <h3 class="text-xl leading-snug">Pain Medicine</h3>
+                            </div>
+                            <p class="mt-4 line-clamp-2 text-sm">Long-lasting back, neck and nerve pain managed with a
+                                plan that avoids unnecessary medicine.</p><span
+                                class="mt-4 inline-flex items-center gap-2 text-sm font-bold text-primary-600">View
+                                department <i
+                                    class="fa-solid fa-arrow-right transition duration-300 group-hover:translate-x-1"></i></span>
+                        </div>
+                    </a><a href="pages/departments.html"
+                        class="group flex flex-col justify-between rounded-xl bg-gradient-to-br from-forest via-deep to-primary-700 p-8 text-white transition duration-300 hover:-translate-y-1">
+                        <div><span class="grid size-12 place-items-center rounded-lg bg-white/15 text-lg"><i
+                                    class="fa-solid fa-grip"></i></span>
+                            <h3 class="mt-6 text-2xl text-white">All 7 departments</h3>
+                            <p class="mt-3 text-sm text-primary-100">Including radiology, laboratory and pain medicine.
+                            </p>
+                        </div><span class="mt-8 inline-flex items-center gap-2 text-sm font-bold">Explore <i
+                                class="fa-solid fa-arrow-right transition duration-300 group-hover:translate-x-1"></i></span>
+                    </a></div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24 bg-primary-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-12 flex flex-wrap items-end justify-between gap-6">
+                    <div>
+                        <div class="max-w-2xl mb-0"><span
+                                class="inline-flex items-center gap-2 rounded-md bg-primary-50 text-primary-700 px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                                    class="size-2 rounded-full bg-primary-500"></span>Our doctors</span>
+                            <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl">Meet the
+                                specialists taking serials</h2>
+                        </div>
+                    </div>
+                    <div class="flex gap-2"><button type="button"
+                            class="doc-prev grid size-12 place-items-center rounded-lg bg-white text-ink ring-1 ring-gray-300 transition duration-300 hover:bg-forest hover:text-white hover:ring-forest"
+                            aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button><button type="button"
+                            class="doc-next grid size-12 place-items-center rounded-lg bg-white text-ink ring-1 ring-gray-300 transition duration-300 hover:bg-forest hover:text-white hover:ring-forest"
+                            aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button></div>
+                </div>
+                <div class="swiper doctor-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide !h-auto">
+                            <article
+                                class="group h-full overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"
+                                data-dept="gynae" data-name="dr. rahima sultana gynaecology &amp; obstetrics"><a
+                                    href="pages/dr-rahima-sultana.html" class="block">
+                                    <div class="relative overflow-hidden aspect-[4/4.2]"><img
+                                            src="https://images.unsplash.com/photo-1638202993928-7267aad84c31?auto=format&fit=crop&w=600&q=75&h=700"
+                                            alt="Dr. Rahima Sultana" loading="lazy"
+                                            class="size-full object-cover transition duration-500 group-hover:scale-105">
+                                        <div
+                                            class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                                        </div>
+                                    </div>
+                                </a>
+                                <div class="p-6"><span
+                                        class="text-xs font-bold uppercase tracking-wider text-primary-600">Gynaecology
+                                        &amp; Obstetrics</span>
+                                    <h3 class="mt-1 text-xl"><a href="pages/dr-rahima-sultana.html"
+                                            class="transition duration-300 hover:text-primary-600">Dr. Rahima
+                                            Sultana</a></h3>
+                                    <p class="mt-1 text-sm">MBBS, FCPS (Gynae &amp; Obs)</p>
+                                    <ul class="mt-4 space-y-2 text-sm">
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-calendar-days mt-0.5 text-primary-600"></i>Sat, Mon,
+                                            Wed</li>
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-clock mt-0.5 text-primary-600"></i>5:00 PM – 9:00 PM
+                                        </li>
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-bangladeshi-taka-sign mt-0.5 text-primary-600"></i>Fee
+                                            ৳800</li>
+                                    </ul><a href="pages/serial.html?doctor=dr-rahima-sultana"
+                                        class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-primary-600 text-white hover:bg-primary-700 mt-5 w-full">Take
+                                        serial</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="swiper-slide !h-auto">
+                            <article
+                                class="group h-full overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"
+                                data-dept="medicine" data-name="dr. mahmudul hasan medicine"><a
+                                    href="pages/dr-mahmudul-hasan.html" class="block">
+                                    <div class="relative overflow-hidden aspect-[4/4.2]"><img
+                                            src="https://images.unsplash.com/photo-1758691463384-771db2f192b3?auto=format&fit=crop&w=600&q=75&h=700"
+                                            alt="Dr. Mahmudul Hasan" loading="lazy"
+                                            class="size-full object-cover transition duration-500 group-hover:scale-105">
+                                        <div
+                                            class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                                        </div>
+                                    </div>
+                                </a>
+                                <div class="p-6"><span
+                                        class="text-xs font-bold uppercase tracking-wider text-primary-600">Medicine</span>
+                                    <h3 class="mt-1 text-xl"><a href="pages/dr-mahmudul-hasan.html"
+                                            class="transition duration-300 hover:text-primary-600">Dr. Mahmudul
+                                            Hasan</a></h3>
+                                    <p class="mt-1 text-sm">MBBS, MD (Medicine)</p>
+                                    <ul class="mt-4 space-y-2 text-sm">
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-calendar-days mt-0.5 text-primary-600"></i>Sat – Thu
+                                        </li>
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-clock mt-0.5 text-primary-600"></i>4:00 PM – 8:00 PM
+                                        </li>
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-bangladeshi-taka-sign mt-0.5 text-primary-600"></i>Fee
+                                            ৳700</li>
+                                    </ul><a href="pages/serial.html?doctor=dr-mahmudul-hasan"
+                                        class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-primary-600 text-white hover:bg-primary-700 mt-5 w-full">Take
+                                        serial</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="swiper-slide !h-auto">
+                            <article
+                                class="group h-full overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"
+                                data-dept="ortho" data-name="dr. tanvir ahmed orthopaedics"><a
+                                    href="pages/dr-tanvir-ahmed.html" class="block">
+                                    <div class="relative overflow-hidden aspect-[4/4.2]"><img
+                                            src="https://images.unsplash.com/photo-1758691463333-c79215e8bc3b?auto=format&fit=crop&w=600&q=75&h=700"
+                                            alt="Dr. Tanvir Ahmed" loading="lazy"
+                                            class="size-full object-cover transition duration-500 group-hover:scale-105">
+                                        <div
+                                            class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                                        </div>
+                                    </div>
+                                </a>
+                                <div class="p-6"><span
+                                        class="text-xs font-bold uppercase tracking-wider text-primary-600">Orthopaedics</span>
+                                    <h3 class="mt-1 text-xl"><a href="pages/dr-tanvir-ahmed.html"
+                                            class="transition duration-300 hover:text-primary-600">Dr. Tanvir Ahmed</a>
+                                    </h3>
+                                    <p class="mt-1 text-sm">MBBS, MS (Orthopaedics)</p>
+                                    <ul class="mt-4 space-y-2 text-sm">
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-calendar-days mt-0.5 text-primary-600"></i>Sun, Tue,
+                                            Thu</li>
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-clock mt-0.5 text-primary-600"></i>5:00 PM – 9:00 PM
+                                        </li>
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-bangladeshi-taka-sign mt-0.5 text-primary-600"></i>Fee
+                                            ৳900</li>
+                                    </ul><a href="pages/serial.html?doctor=dr-tanvir-ahmed"
+                                        class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-primary-600 text-white hover:bg-primary-700 mt-5 w-full">Take
+                                        serial</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="swiper-slide !h-auto">
+                            <article
+                                class="group h-full overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"
+                                data-dept="ent" data-name="dr. imran chowdhury ent"><a
+                                    href="pages/dr-imran-chowdhury.html" class="block">
+                                    <div class="relative overflow-hidden aspect-[4/4.2]"><img
+                                            src="https://images.unsplash.com/photo-1758691461513-88a0aef72160?auto=format&fit=crop&w=600&q=75&h=700"
+                                            alt="Dr. Imran Chowdhury" loading="lazy"
+                                            class="size-full object-cover transition duration-500 group-hover:scale-105">
+                                        <div
+                                            class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                                        </div>
+                                    </div>
+                                </a>
+                                <div class="p-6"><span
+                                        class="text-xs font-bold uppercase tracking-wider text-primary-600">ENT</span>
+                                    <h3 class="mt-1 text-xl"><a href="pages/dr-imran-chowdhury.html"
+                                            class="transition duration-300 hover:text-primary-600">Dr. Imran
+                                            Chowdhury</a></h3>
+                                    <p class="mt-1 text-sm">MBBS, DLO</p>
+                                    <ul class="mt-4 space-y-2 text-sm">
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-calendar-days mt-0.5 text-primary-600"></i>Sat, Mon,
+                                            Thu</li>
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-clock mt-0.5 text-primary-600"></i>6:00 PM – 9:00 PM
+                                        </li>
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-bangladeshi-taka-sign mt-0.5 text-primary-600"></i>Fee
+                                            ৳700</li>
+                                    </ul><a href="pages/serial.html?doctor=dr-imran-chowdhury"
+                                        class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-primary-600 text-white hover:bg-primary-700 mt-5 w-full">Take
+                                        serial</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="swiper-slide !h-auto">
+                            <article
+                                class="group h-full overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"
+                                data-dept="pain" data-name="dr. nusrat jahan pain medicine"><a
+                                    href="pages/dr-nusrat-jahan.html" class="block">
+                                    <div class="relative overflow-hidden aspect-[4/4.2]"><img
+                                            src="https://images.unsplash.com/photo-1550831107-1553da8c8464?auto=format&fit=crop&w=600&q=75&h=700"
+                                            alt="Dr. Nusrat Jahan" loading="lazy"
+                                            class="size-full object-cover transition duration-500 group-hover:scale-105">
+                                        <div
+                                            class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                                        </div>
+                                    </div>
+                                </a>
+                                <div class="p-6"><span
+                                        class="text-xs font-bold uppercase tracking-wider text-primary-600">Pain
+                                        Medicine</span>
+                                    <h3 class="mt-1 text-xl"><a href="pages/dr-nusrat-jahan.html"
+                                            class="transition duration-300 hover:text-primary-600">Dr. Nusrat Jahan</a>
+                                    </h3>
+                                    <p class="mt-1 text-sm">MBBS, FCPS (Pain Medicine)</p>
+                                    <ul class="mt-4 space-y-2 text-sm">
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-calendar-days mt-0.5 text-primary-600"></i>Sun, Wed,
+                                            Fri</li>
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-clock mt-0.5 text-primary-600"></i>3:00 PM – 7:00 PM
+                                        </li>
+                                        <li class="flex gap-2"><i
+                                                class="fa-solid fa-bangladeshi-taka-sign mt-0.5 text-primary-600"></i>Fee
+                                            ৳800</li>
+                                    </ul><a href="pages/serial.html?doctor=dr-nusrat-jahan"
+                                        class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-primary-600 text-white hover:bg-primary-700 mt-5 w-full">Take
+                                        serial</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-10 text-center"><a href="pages/doctors.html"
+                        class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 border-2 border-forest/15 text-forest hover:border-forest hover:bg-forest hover:text-white">View
+                        all doctors <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12"><span
+                        class="inline-flex items-center gap-2 rounded-md bg-primary-50 text-primary-700 px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                            class="size-2 rounded-full bg-primary-500"></span>Common tests</span>
+                    <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl">Know the price
+                        before you walk in</h2>
+                    <p class="mt-4 text-base">Every test lists its price, fasting need and report time. Prices shown are
+                        sample values; replace them with your own.</p>
+                </div>
+                <div class="md:overflow-hidden md:rounded-xl md:ring-1 md:ring-gray-200">
+                    <table class="w-full text-left text-sm max-md:block md:bg-white">
+                        <thead class="bg-forest text-xs uppercase tracking-wider text-white max-md:hidden">
+                            <tr>
+                                <th class="px-5 py-4">Test</th>
+                                <th class="px-5 py-4">Type</th>
+                                <th class="px-5 py-4">Price</th>
+                                <th class="px-5 py-4">Fasting</th>
+                                <th class="px-5 py-4">Report</th>
+                            </tr>
+                        </thead>
+                        <tbody class="max-md:block max-md:space-y-4">
+                            <tr data-test="complete blood count (cbc) blood"
+                                class="transition duration-300 hover:bg-primary-50 max-md:block max-md:overflow-hidden max-md:rounded-xl max-md:bg-white max-md:ring-1 max-md:ring-gray-200 md:border-t md:border-gray-100">
+                                <td data-label="Test"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-semibold text-ink">Complete Blood Count (CBC)</span></td>
+                                <td data-label="Type"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span
+                                        class="rounded-md bg-primary-50 px-2.5 py-1 text-xs font-bold text-primary-700">Blood</span>
+                                </td>
+                                <td data-label="Price"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-bold text-ink">৳400</span></td>
+                                <td data-label="Fasting"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Not needed</td>
+                                <td data-label="Report"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Same day</td>
+                            </tr>
+                            <tr data-test="random blood sugar blood"
+                                class="transition duration-300 hover:bg-primary-50 max-md:block max-md:overflow-hidden max-md:rounded-xl max-md:bg-white max-md:ring-1 max-md:ring-gray-200 md:border-t md:border-gray-100">
+                                <td data-label="Test"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-semibold text-ink">Random Blood Sugar</span></td>
+                                <td data-label="Type"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span
+                                        class="rounded-md bg-primary-50 px-2.5 py-1 text-xs font-bold text-primary-700">Blood</span>
+                                </td>
+                                <td data-label="Price"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-bold text-ink">৳120</span></td>
+                                <td data-label="Fasting"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Not needed</td>
+                                <td data-label="Report"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    30 minutes</td>
+                            </tr>
+                            <tr data-test="hba1c blood"
+                                class="transition duration-300 hover:bg-primary-50 max-md:block max-md:overflow-hidden max-md:rounded-xl max-md:bg-white max-md:ring-1 max-md:ring-gray-200 md:border-t md:border-gray-100">
+                                <td data-label="Test"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-semibold text-ink">HbA1c</span></td>
+                                <td data-label="Type"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span
+                                        class="rounded-md bg-primary-50 px-2.5 py-1 text-xs font-bold text-primary-700">Blood</span>
+                                </td>
+                                <td data-label="Price"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-bold text-ink">৳1,200</span></td>
+                                <td data-label="Fasting"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Not needed</td>
+                                <td data-label="Report"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Same day</td>
+                            </tr>
+                            <tr data-test="lipid profile blood"
+                                class="transition duration-300 hover:bg-primary-50 max-md:block max-md:overflow-hidden max-md:rounded-xl max-md:bg-white max-md:ring-1 max-md:ring-gray-200 md:border-t md:border-gray-100">
+                                <td data-label="Test"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-semibold text-ink">Lipid Profile</span></td>
+                                <td data-label="Type"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span
+                                        class="rounded-md bg-primary-50 px-2.5 py-1 text-xs font-bold text-primary-700">Blood</span>
+                                </td>
+                                <td data-label="Price"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-bold text-ink">৳1,000</span></td>
+                                <td data-label="Fasting"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    10–12 hours</td>
+                                <td data-label="Report"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Same day</td>
+                            </tr>
+                            <tr data-test="serum creatinine blood"
+                                class="transition duration-300 hover:bg-primary-50 max-md:block max-md:overflow-hidden max-md:rounded-xl max-md:bg-white max-md:ring-1 max-md:ring-gray-200 md:border-t md:border-gray-100">
+                                <td data-label="Test"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-semibold text-ink">Serum Creatinine</span></td>
+                                <td data-label="Type"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span
+                                        class="rounded-md bg-primary-50 px-2.5 py-1 text-xs font-bold text-primary-700">Blood</span>
+                                </td>
+                                <td data-label="Price"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-bold text-ink">৳350</span></td>
+                                <td data-label="Fasting"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Not needed</td>
+                                <td data-label="Report"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Same day</td>
+                            </tr>
+                            <tr data-test="sgpt (alt) blood"
+                                class="transition duration-300 hover:bg-primary-50 max-md:block max-md:overflow-hidden max-md:rounded-xl max-md:bg-white max-md:ring-1 max-md:ring-gray-200 md:border-t md:border-gray-100">
+                                <td data-label="Test"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-semibold text-ink">SGPT (ALT)</span></td>
+                                <td data-label="Type"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span
+                                        class="rounded-md bg-primary-50 px-2.5 py-1 text-xs font-bold text-primary-700">Blood</span>
+                                </td>
+                                <td data-label="Price"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-bold text-ink">৳350</span></td>
+                                <td data-label="Fasting"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Not needed</td>
+                                <td data-label="Report"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Same day</td>
+                            </tr>
+                            <tr data-test="tsh hormone"
+                                class="transition duration-300 hover:bg-primary-50 max-md:block max-md:overflow-hidden max-md:rounded-xl max-md:bg-white max-md:ring-1 max-md:ring-gray-200 md:border-t md:border-gray-100">
+                                <td data-label="Test"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-semibold text-ink">TSH</span></td>
+                                <td data-label="Type"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span
+                                        class="rounded-md bg-primary-50 px-2.5 py-1 text-xs font-bold text-primary-700">Hormone</span>
+                                </td>
+                                <td data-label="Price"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-bold text-ink">৳800</span></td>
+                                <td data-label="Fasting"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Not needed</td>
+                                <td data-label="Report"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Next day</td>
+                            </tr>
+                            <tr data-test="dengue ns1 antigen infection"
+                                class="transition duration-300 hover:bg-primary-50 max-md:block max-md:overflow-hidden max-md:rounded-xl max-md:bg-white max-md:ring-1 max-md:ring-gray-200 md:border-t md:border-gray-100">
+                                <td data-label="Test"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-semibold text-ink">Dengue NS1 Antigen</span></td>
+                                <td data-label="Type"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span
+                                        class="rounded-md bg-primary-50 px-2.5 py-1 text-xs font-bold text-primary-700">Infection</span>
+                                </td>
+                                <td data-label="Price"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    <span class="font-bold text-ink">৳300</span></td>
+                                <td data-label="Fasting"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Not needed</td>
+                                <td data-label="Report"
+                                    class="px-5 py-4 max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:border-t max-md:border-gray-100 max-md:px-4 max-md:py-3 max-md:first:border-0 max-md:first:bg-primary-50 before:text-xs before:font-bold before:uppercase before:tracking-wider before:text-muted before:content-[attr(data-label)] md:before:hidden">
+                                    Same day</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="mt-8 text-center"><a href="pages/diagnostics.html"
+                        class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-primary-600 text-white hover:bg-primary-700">See
+                        full test list <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24 bg-primary-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12 mx-auto text-center"><span
+                        class="inline-flex items-center gap-2 rounded-md bg-primary-50 text-primary-700 px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                            class="size-2 rounded-full bg-primary-500"></span>Packages</span>
+                    <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl">Fixed prices for the
+                        care you plan ahead</h2>
+                </div>
+                <div class="grid gap-6 lg:grid-cols-3">
+                    <div
+                        class="relative flex flex-col rounded-xl p-8 transition duration-300 bg-white ring-1 ring-gray-200 hover:ring-primary-500">
+                        <h3 class="text-xl text-ink">Normal Delivery</h3>
+                        <p class="mt-2 text-sm">Mother and baby care for a normal delivery.</p>
+                        <p class="mt-6 text-4xl font-extrabold text-ink">৳10,000</p>
+                        <ul class="mt-6 flex-1 space-y-3 text-sm">
+                            <li class="flex gap-3"><i
+                                    class="fa-solid fa-circle-check mt-1 text-primary-600"></i>Delivery room and doctor
+                                fee</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check mt-1 text-primary-600"></i>2 days
+                                general ward stay</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check mt-1 text-primary-600"></i>Newborn
+                                check-up</li>
+                            <li class="flex gap-3"><i
+                                    class="fa-solid fa-circle-check mt-1 text-primary-600"></i>Standard medicines</li>
+                        </ul><a href="pages/serial.html"
+                            class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 border-2 border-forest/15 text-forest hover:border-forest hover:bg-forest hover:text-white mt-8 w-full">Ask
+                            about this package</a>
+                    </div>
+                    <div
+                        class="relative flex flex-col rounded-xl p-8 transition duration-300 bg-gradient-to-br from-forest via-deep to-primary-700 text-white">
+                        <span
+                            class="absolute right-6 top-6 rounded-md bg-primary-500 px-3 py-1 text-xs font-bold text-white">Most
+                            chosen</span>
+                        <h3 class="text-xl text-white">Caesarean Delivery</h3>
+                        <p class="mt-2 text-sm text-primary-100">Planned or emergency caesarean section.</p>
+                        <p class="mt-6 text-4xl font-extrabold text-white">৳16,000</p>
+                        <ul class="mt-6 flex-1 space-y-3 text-sm">
+                            <li class="flex gap-3"><i
+                                    class="fa-solid fa-circle-check mt-1 text-primary-200"></i>Surgeon, anaesthesia and
+                                OT fee</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check mt-1 text-primary-200"></i>3 days
+                                stay in single cabin</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check mt-1 text-primary-200"></i>Newborn
+                                check-up</li>
+                            <li class="flex gap-3"><i
+                                    class="fa-solid fa-circle-check mt-1 text-primary-200"></i>Pre-surgery tests</li>
+                        </ul><a href="pages/serial.html"
+                            class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-white text-forest hover:bg-primary-100 mt-8 w-full">Ask
+                            about this package</a>
+                    </div>
+                    <div
+                        class="relative flex flex-col rounded-xl p-8 transition duration-300 bg-white ring-1 ring-gray-200 hover:ring-primary-500">
+                        <h3 class="text-xl text-ink">Basic Health Check</h3>
+                        <p class="mt-2 text-sm">A yearly check-up for adults.</p>
+                        <p class="mt-6 text-4xl font-extrabold text-ink">৳3,500</p>
+                        <ul class="mt-6 flex-1 space-y-3 text-sm">
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check mt-1 text-primary-600"></i>CBC,
+                                sugar and lipid profile</li>
+                            <li class="flex gap-3"><i
+                                    class="fa-solid fa-circle-check mt-1 text-primary-600"></i>Creatinine and SGPT</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check mt-1 text-primary-600"></i>ECG and
+                                chest X-ray</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check mt-1 text-primary-600"></i>Doctor
+                                consultation</li>
+                        </ul><a href="pages/serial.html"
+                            class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 border-2 border-forest/15 text-forest hover:border-forest hover:bg-forest hover:text-white mt-8 w-full">Ask
+                            about this package</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24 bg-gradient-to-br from-forest via-deep to-primary-700">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12 mx-auto text-center"><span
+                        class="inline-flex items-center gap-2 rounded-md bg-white/10 text-white px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                            class="size-2 rounded-full bg-primary-500"></span>How serial works</span>
+                    <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl text-white">Four
+                        simple steps, no queue at the counter</h2>
+                </div>
+                <div class="grid gap-5 sm:grid-cols-2">
+                    <div
+                        class="rounded-xl bg-white/10 p-6 ring-1 ring-white/15 transition duration-300 hover:bg-white/15">
+                        <span
+                            class="grid size-11 place-items-center rounded-lg bg-white text-lg font-extrabold text-forest">1</span>
+                        <h3 class="mt-5 text-lg text-white">Choose a doctor</h3>
+                        <p class="mt-2 text-sm text-primary-100">Browse doctors by department and check their chamber
+                            days.</p>
+                    </div>
+                    <div
+                        class="rounded-xl bg-white/10 p-6 ring-1 ring-white/15 transition duration-300 hover:bg-white/15">
+                        <span
+                            class="grid size-11 place-items-center rounded-lg bg-white text-lg font-extrabold text-forest">2</span>
+                        <h3 class="mt-5 text-lg text-white">Call or book online</h3>
+                        <p class="mt-2 text-sm text-primary-100">Use the serial form or call our serial line.</p>
+                    </div>
+                    <div
+                        class="rounded-xl bg-white/10 p-6 ring-1 ring-white/15 transition duration-300 hover:bg-white/15">
+                        <span
+                            class="grid size-11 place-items-center rounded-lg bg-white text-lg font-extrabold text-forest">3</span>
+                        <h3 class="mt-5 text-lg text-white">Get your serial number</h3>
+                        <p class="mt-2 text-sm text-primary-100">We confirm your serial and approximate time by phone.
+                        </p>
+                    </div>
+                    <div
+                        class="rounded-xl bg-white/10 p-6 ring-1 ring-white/15 transition duration-300 hover:bg-white/15">
+                        <span
+                            class="grid size-11 place-items-center rounded-lg bg-white text-lg font-extrabold text-forest">4</span>
+                        <h3 class="mt-5 text-lg text-white">Arrive 20 minutes early</h3>
+                        <p class="mt-2 text-sm text-primary-100">Bring previous reports and your phone number.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid items-center gap-12 lg:grid-cols-2">
+                    <div class="relative overflow-hidden aspect-[4/3] rounded-xl"><img
+                            src="https://images.unsplash.com/photo-1648224395352-812a6ce3431c?auto=format&fit=crop&w=900&q=75&h=700"
+                            alt="Hospital cabin" loading="lazy" class="size-full object-cover">
+                        <div
+                            class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                        </div>
+                    </div>
+                    <div>
+                        <div class="max-w-2xl mb-12"><span
+                                class="inline-flex items-center gap-2 rounded-md bg-primary-50 text-primary-700 px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                                    class="size-2 rounded-full bg-primary-500"></span>Beds &amp; cabins</span>
+                            <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl">Comfortable
+                                stays at clear daily rates</h2>
+                            <p class="mt-4 text-base">Rates are per day and include nursing care. Doctor visit and
+                                medicine are charged separately.</p>
+                        </div>
+                        <div class="rounded-xl bg-white px-6 ring-1 ring-gray-200">
+                            <div
+                                class="flex items-center justify-between gap-4 border-t border-gray-100 py-4 first:border-0">
+                                <div>
+                                    <p class="font-bold text-ink">VIP Cabin</p>
+                                    <p class="text-sm">Attached bath, AC, sofa for attendant, TV</p>
+                                </div>
+                                <p class="shrink-0 text-xl font-extrabold text-primary-600">৳2,500<span
+                                        class="text-xs font-semibold text-muted"> / day</span></p>
+                            </div>
+                            <div
+                                class="flex items-center justify-between gap-4 border-t border-gray-100 py-4 first:border-0">
+                                <div>
+                                    <p class="font-bold text-ink">Single Cabin</p>
+                                    <p class="text-sm">Attached bath, AC, attendant bed</p>
+                                </div>
+                                <p class="shrink-0 text-xl font-extrabold text-primary-600">৳1,800<span
+                                        class="text-xs font-semibold text-muted"> / day</span></p>
+                            </div>
+                            <div
+                                class="flex items-center justify-between gap-4 border-t border-gray-100 py-4 first:border-0">
+                                <div>
+                                    <p class="font-bold text-ink">Twin Cabin</p>
+                                    <p class="text-sm">Shared AC cabin, attached bath</p>
+                                </div>
+                                <p class="shrink-0 text-xl font-extrabold text-primary-600">৳1,200<span
+                                        class="text-xs font-semibold text-muted"> / day</span></p>
+                            </div>
+                            <div
+                                class="flex items-center justify-between gap-4 border-t border-gray-100 py-4 first:border-0">
+                                <div>
+                                    <p class="font-bold text-ink">Women's Ward</p>
+                                    <p class="text-sm">Female nurses, curtain partitions</p>
+                                </div>
+                                <p class="shrink-0 text-xl font-extrabold text-primary-600">৳800<span
+                                        class="text-xs font-semibold text-muted"> / day</span></p>
+                            </div>
+                            <div
+                                class="flex items-center justify-between gap-4 border-t border-gray-100 py-4 first:border-0">
+                                <div>
+                                    <p class="font-bold text-ink">Men's Ward</p>
+                                    <p class="text-sm">Fan-cooled, bedside locker</p>
+                                </div>
+                                <p class="shrink-0 text-xl font-extrabold text-primary-600">৳800<span
+                                        class="text-xs font-semibold text-muted"> / day</span></p>
+                            </div>
+                        </div><a href="pages/beds.html"
+                            class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-primary-600 text-white hover:bg-primary-700 mt-8">See
+                            bed details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24 bg-primary-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12 mx-auto text-center"><span
+                        class="inline-flex items-center gap-2 rounded-md bg-primary-50 text-primary-700 px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                            class="size-2 rounded-full bg-primary-500"></span>Our promise</span>
+                    <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl">Honest care you can
+                        check</h2>
+                </div>
+                <div class="grid gap-5 sm:grid-cols-2">
+                    <div
+                        class="rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500 p-6">
+                        <span
+                            class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600"><i
+                                class="fa-solid fa-file-invoice"></i></span>
+                        <h3 class="mt-5 text-lg">Published prices</h3>
+                        <p class="mt-2 text-sm">Test and bed prices are listed openly.</p>
+                    </div>
+                    <div
+                        class="rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500 p-6">
+                        <span
+                            class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600"><i
+                                class="fa-solid fa-qrcode"></i></span>
+                        <h3 class="mt-5 text-lg">QR-verified reports</h3>
+                        <p class="mt-2 text-sm">Scan the code on any report to confirm it is genuine.</p>
+                    </div>
+                    <div
+                        class="rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500 p-6">
+                        <span
+                            class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600"><i
+                                class="fa-solid fa-receipt"></i></span>
+                        <h3 class="mt-5 text-lg">Receipt for every payment</h3>
+                        <p class="mt-2 text-sm">Printed receipts for all services, always.</p>
+                    </div>
+                    <div
+                        class="rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500 p-6">
+                        <span
+                            class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600"><i
+                                class="fa-solid fa-shield-heart"></i></span>
+                        <h3 class="mt-5 text-lg">Licensed and inspected</h3>
+                        <p class="mt-2 text-sm">See our licences and registration on the licence page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid items-start gap-10 lg:grid-cols-2">
+                    <div>
+                        <div class="max-w-2xl mb-12"><span
+                                class="inline-flex items-center gap-2 rounded-md bg-primary-50 text-primary-700 px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                                    class="size-2 rounded-full bg-primary-500"></span>Find us</span>
+                            <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl">Visit or
+                                call, we are here</h2>
+                            <p class="mt-4 text-base">Station Road, Bogura 5800, Bangladesh. OPD Sat – Thu, 9:00 AM –
+                                9:00 PM. Diagnostics Every day, 7:00 AM – 10:00 PM.</p>
+                        </div>
+                        <div class="grid gap-4 sm:grid-cols-2"><a href="tel:+8801700000111"
+                                class="group flex items-center gap-4 p-5 rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"><span
+                                    class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600 transition duration-300 group-hover:bg-primary-600 group-hover:text-white"><i
+                                        class="fa-solid fa-truck-medical"></i></span><span><span
+                                        class="block text-xs font-bold uppercase tracking-wider text-primary-600">Emergency</span><span
+                                        class="block text-lg font-bold text-ink">+880 1700-000111</span></span></a><a
+                                href="tel:+8801700000222"
+                                class="group flex items-center gap-4 p-5 rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"><span
+                                    class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600 transition duration-300 group-hover:bg-primary-600 group-hover:text-white"><i
+                                        class="fa-solid fa-ticket"></i></span><span><span
+                                        class="block text-xs font-bold uppercase tracking-wider text-primary-600">Doctor
+                                        serial</span><span class="block text-lg font-bold text-ink">+880
+                                        1700-000222</span></span></a><a href="tel:+8801700000333"
+                                class="group flex items-center gap-4 p-5 rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"><span
+                                    class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600 transition duration-300 group-hover:bg-primary-600 group-hover:text-white"><i
+                                        class="fa-solid fa-headset"></i></span><span><span
+                                        class="block text-xs font-bold uppercase tracking-wider text-primary-600">Reception</span><span
+                                        class="block text-lg font-bold text-ink">+880 1700-000333</span></span></a><a
+                                href="tel:+8801700000444"
+                                class="group flex items-center gap-4 p-5 rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500"><span
+                                    class="grid size-12 shrink-0 place-items-center rounded-lg bg-primary-50 text-lg text-primary-600 transition duration-300 group-hover:bg-primary-600 group-hover:text-white"><i
+                                        class="fa-solid fa-truck-medical"></i></span><span><span
+                                        class="block text-xs font-bold uppercase tracking-wider text-primary-600">Ambulance</span><span
+                                        class="block text-lg font-bold text-ink">+880 1700-000444</span></span></a>
+                        </div>
+                    </div>
+                    <div><iframe title="Map" class="h-[26rem] w-full rounded-xl border-0" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            src="https://www.google.com/maps?q=Bogura%20Station%20Road&output=embed"></iframe></div>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24 bg-primary-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid items-start gap-10 lg:grid-cols-[1fr_1.3fr]">
+                    <div>
+                        <div class="max-w-2xl mb-12"><span
+                                class="inline-flex items-center gap-2 rounded-md bg-primary-50 text-primary-700 px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                                    class="size-2 rounded-full bg-primary-500"></span>Quick answers</span>
+                            <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl">Questions
+                                people ask us most</h2>
+                        </div><a href="pages/faq.html"
+                            class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 border-2 border-forest/15 text-forest hover:border-forest hover:bg-forest hover:text-white">See
+                            all FAQs <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div>
+                        <div class="hs-accordion-group space-y-3">
+                            <div class="hs-accordion active rounded-lg bg-white ring-1 ring-gray-200 transition duration-300 hs-accordion-active:ring-primary-500"
+                                id="h0"><button type="button"
+                                    class="hs-accordion-toggle flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-base font-bold text-ink"
+                                    aria-controls="hc0" aria-expanded="true">How do I get a doctor's serial?<span
+                                        class="grid size-9 shrink-0 place-items-center rounded-lg bg-forest/5 text-sm text-ink"><span
+                                            class="hs-accordion-active:hidden"><i
+                                                class="fa-solid fa-plus"></i></span><span
+                                            class="hidden hs-accordion-active:block"><i
+                                                class="fa-solid fa-minus"></i></span></span></button>
+                                <div id="hc0"
+                                    class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300"
+                                    role="region">
+                                    <p class="px-6 pb-5 text-sm leading-relaxed">Call our serial number, message us, or
+                                        use the serial form on this website. You will get a serial number by phone.
+                                        Please arrive 20 minutes early.</p>
+                                </div>
+                            </div>
+                            <div class="hs-accordion rounded-lg bg-white ring-1 ring-gray-200 transition duration-300 hs-accordion-active:ring-primary-500"
+                                id="h1"><button type="button"
+                                    class="hs-accordion-toggle flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-base font-bold text-ink"
+                                    aria-controls="hc1" aria-expanded="false">Is emergency open at night?<span
+                                        class="grid size-9 shrink-0 place-items-center rounded-lg bg-forest/5 text-sm text-ink"><span
+                                            class="hs-accordion-active:hidden"><i
+                                                class="fa-solid fa-plus"></i></span><span
+                                            class="hidden hs-accordion-active:block"><i
+                                                class="fa-solid fa-minus"></i></span></span></button>
+                                <div id="hc1"
+                                    class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300"
+                                    role="region">
+                                    <p class="px-6 pb-5 text-sm leading-relaxed">Yes. Emergency, ambulance and the
+                                        pharmacy are open 24 hours, every day, including holidays.</p>
+                                </div>
+                            </div>
+                            <div class="hs-accordion rounded-lg bg-white ring-1 ring-gray-200 transition duration-300 hs-accordion-active:ring-primary-500"
+                                id="h2"><button type="button"
+                                    class="hs-accordion-toggle flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-base font-bold text-ink"
+                                    aria-controls="hc2" aria-expanded="false">Can I collect my reports later?<span
+                                        class="grid size-9 shrink-0 place-items-center rounded-lg bg-forest/5 text-sm text-ink"><span
+                                            class="hs-accordion-active:hidden"><i
+                                                class="fa-solid fa-plus"></i></span><span
+                                            class="hidden hs-accordion-active:block"><i
+                                                class="fa-solid fa-minus"></i></span></span></button>
+                                <div id="hc2"
+                                    class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300"
+                                    role="region">
+                                    <p class="px-6 pb-5 text-sm leading-relaxed">Yes. Reports are ready in the time
+                                        shown against each test. You can collect them from the reception with your
+                                        receipt.</p>
+                                </div>
+                            </div>
+                            <div class="hs-accordion rounded-lg bg-white ring-1 ring-gray-200 transition duration-300 hs-accordion-active:ring-primary-500"
+                                id="h3"><button type="button"
+                                    class="hs-accordion-toggle flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-base font-bold text-ink"
+                                    aria-controls="hc3" aria-expanded="false">Do you collect samples from home?<span
+                                        class="grid size-9 shrink-0 place-items-center rounded-lg bg-forest/5 text-sm text-ink"><span
+                                            class="hs-accordion-active:hidden"><i
+                                                class="fa-solid fa-plus"></i></span><span
+                                            class="hidden hs-accordion-active:block"><i
+                                                class="fa-solid fa-minus"></i></span></span></button>
+                                <div id="hc3"
+                                    class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300"
+                                    role="region">
+                                    <p class="px-6 pb-5 text-sm leading-relaxed">Yes, within our service area. Call the
+                                        reception to book a time. A small collection fee applies.</p>
+                                </div>
+                            </div>
+                            <div class="hs-accordion rounded-lg bg-white ring-1 ring-gray-200 transition duration-300 hs-accordion-active:ring-primary-500"
+                                id="h4"><button type="button"
+                                    class="hs-accordion-toggle flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-base font-bold text-ink"
+                                    aria-controls="hc4" aria-expanded="false">Which payment methods do you accept?<span
+                                        class="grid size-9 shrink-0 place-items-center rounded-lg bg-forest/5 text-sm text-ink"><span
+                                            class="hs-accordion-active:hidden"><i
+                                                class="fa-solid fa-plus"></i></span><span
+                                            class="hidden hs-accordion-active:block"><i
+                                                class="fa-solid fa-minus"></i></span></span></button>
+                                <div id="hc4"
+                                    class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300"
+                                    role="region">
+                                    <p class="px-6 pb-5 text-sm leading-relaxed">Cash, bKash, Nagad and major cards at
+                                        the reception. You always receive a printed receipt.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12"><span
+                        class="inline-flex items-center gap-2 rounded-md bg-primary-50 text-primary-700 px-4 py-1.5 text-xs font-bold uppercase tracking-widest"><span
+                            class="size-2 rounded-full bg-primary-500"></span>Health tips</span>
+                    <h2 class="mt-4 text-3xl font-extrabold leading-[1.15] sm:text-4xl lg:text-5xl">Simple advice from
+                        our doctors</h2>
+                </div>
+                <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                    <article
+                        class="group overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500">
+                        <a href="pages/insight-know-your-blood-sugar.html">
+                            <div class="relative overflow-hidden aspect-[16/10]"><img
+                                    src="https://images.unsplash.com/photo-1758691463331-2ac00e6f676f?auto=format&fit=crop&w=700&q=75&h=440"
+                                    alt="Know your blood sugar before it becomes a problem" loading="lazy"
+                                    class="size-full object-cover transition duration-500 group-hover:scale-105">
+                                <div
+                                    class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                                </div>
+                            </div>
+                        </a>
+                        <div class="p-6"><span
+                                class="text-xs font-bold uppercase tracking-wider text-primary-600">Diabetes</span>
+                            <h3 class="mt-2 text-lg leading-snug"><a href="pages/insight-know-your-blood-sugar.html"
+                                    class="transition duration-300 hover:text-primary-600">Know your blood sugar before
+                                    it becomes a problem</a></h3>
+                            <p class="mt-2 text-sm">A simple yearly test can catch high sugar years before symptoms
+                                start.</p>
+                        </div>
+                    </article>
+                    <article
+                        class="group overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500">
+                        <a href="pages/insight-pregnancy-checkups.html">
+                            <div class="relative overflow-hidden aspect-[16/10]"><img
+                                    src="https://images.unsplash.com/photo-1676313030076-4ac0b37050fd?auto=format&fit=crop&w=700&q=75&h=440"
+                                    alt="Five antenatal check-ups every mother should not skip" loading="lazy"
+                                    class="size-full object-cover transition duration-500 group-hover:scale-105">
+                                <div
+                                    class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                                </div>
+                            </div>
+                        </a>
+                        <div class="p-6"><span
+                                class="text-xs font-bold uppercase tracking-wider text-primary-600">Mother &amp;
+                                Child</span>
+                            <h3 class="mt-2 text-lg leading-snug"><a href="pages/insight-pregnancy-checkups.html"
+                                    class="transition duration-300 hover:text-primary-600">Five antenatal check-ups
+                                    every mother should not skip</a></h3>
+                            <p class="mt-2 text-sm">What each visit is for, and which tests to ask about.</p>
+                        </div>
+                    </article>
+                    <article
+                        class="group overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition duration-300 hover:ring-primary-500">
+                        <a href="pages/insight-back-pain-habits.html">
+                            <div class="relative overflow-hidden aspect-[16/10]"><img
+                                    src="https://images.unsplash.com/photo-1761971975724-31001b4de0bf?auto=format&fit=crop&w=700&q=75&h=440"
+                                    alt="Back pain: small daily habits that actually help" loading="lazy"
+                                    class="size-full object-cover transition duration-500 group-hover:scale-105">
+                                <div
+                                    class="pointer-events-none absolute inset-0 bg-gradient-to-br from-deep/25 to-primary-600/15 mix-blend-multiply">
+                                </div>
+                            </div>
+                        </a>
+                        <div class="p-6"><span
+                                class="text-xs font-bold uppercase tracking-wider text-primary-600">Pain</span>
+                            <h3 class="mt-2 text-lg leading-snug"><a href="pages/insight-back-pain-habits.html"
+                                    class="transition duration-300 hover:text-primary-600">Back pain: small daily habits
+                                    that actually help</a></h3>
+                            <p class="mt-2 text-sm">You do not always need an injection or an X-ray.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="relative overflow-hidden rounded-2xl bg-forest p-8 sm:p-12 lg:p-16"><img
+                        src="https://images.unsplash.com/photo-1648224395277-052c8108efa3?auto=format&fit=crop&w=1600&q=75&h=900"
+                        alt="" loading="lazy" class="absolute inset-0 size-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-br from-forest/95 via-deep/90 to-primary-700/90"></div>
+                    <div class="relative grid items-center gap-8 lg:grid-cols-[1.4fr_1fr]">
+                        <div>
+                            <h2 class="text-3xl font-extrabold text-white sm:text-4xl lg:text-5xl">Need to see a doctor
+                                today?</h2>
+                            <p class="mt-4 max-w-xl text-base text-primary-100">Take a serial in two minutes. Our
+                                reception team will confirm your time by phone and tell you what to bring.</p>
+                        </div>
+                        <div class="flex flex-col gap-3 sm:flex-row lg:flex-col"><a href="pages/serial.html"
+                                class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 bg-white text-forest hover:bg-primary-100"><i
+                                    class="fa-solid fa-ticket"></i>Take serial</a><a href="tel:+8801700000222"
+                                class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 text-sm font-bold transition duration-300 border-2 border-white/40 text-white hover:bg-white hover:text-forest"><i
+                                    class="fa-solid fa-phone"></i>+880 1700-000222</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-forest pb-20 text-sm text-primary-100 lg:pb-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid gap-12 lg:grid-cols-3">
+                <div><a href="index.html" class="flex items-center gap-3"><img src="assets/images/logo-mark.svg" alt=""
+                            class="size-11"><span class="text-xl font-extrabold text-white">Shobuj Hospital</span></a>
+                    <p class="mt-5 max-w-sm leading-relaxed">Specialist doctors, a modern diagnostic centre and 24-hour
+                        emergency care, with prices you can see before you pay.</p>
+                    <div class="mt-6 flex gap-2"><a href="#" aria-label="Facebook"
+                            class="grid size-10 place-items-center rounded-lg bg-white/10 text-white transition duration-300 hover:bg-primary-600"><i
+                                class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="YouTube"
+                            class="grid size-10 place-items-center rounded-lg bg-white/10 text-white transition duration-300 hover:bg-primary-600"><i
+                                class="fa-brands fa-youtube"></i></a><a href="#" aria-label="WhatsApp"
+                            class="grid size-10 place-items-center rounded-lg bg-white/10 text-white transition duration-300 hover:bg-primary-600"><i
+                                class="fa-brands fa-whatsapp"></i></a></div>
+                </div>
+                <div class="grid grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-base text-white">Patients</h3>
+                        <ul class="mt-5 space-y-3">
+                            <li><a href="pages/doctors.html" class="transition duration-300 hover:text-white">Find a
+                                    doctor</a></li>
+                            <li><a href="pages/serial.html" class="transition duration-300 hover:text-white">Take
+                                    serial</a></li>
+                            <li><a href="pages/diagnostics.html" class="transition duration-300 hover:text-white">Test
+                                    prices</a></li>
+                            <li><a href="pages/packages.html" class="transition duration-300 hover:text-white">Health
+                                    packages</a></li>
+                            <li><a href="pages/beds.html" class="transition duration-300 hover:text-white">Beds &amp;
+                                    cabins</a></li>
+                            <li><a href="pages/emergency.html"
+                                    class="transition duration-300 hover:text-white">Emergency</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-base text-white">Hospital</h3>
+                        <ul class="mt-5 space-y-3">
+                            <li><a href="pages/about.html" class="transition duration-300 hover:text-white">About us</a>
+                            </li>
+                            <li><a href="pages/licences.html"
+                                    class="transition duration-300 hover:text-white">Licences</a></li>
+                            <li><a href="pages/insights.html" class="transition duration-300 hover:text-white">Health
+                                    tips</a></li>
+                            <li><a href="pages/faq.html" class="transition duration-300 hover:text-white">FAQ</a></li>
+                            <li><a href="pages/careers.html"
+                                    class="transition duration-300 hover:text-white">Careers</a></li>
+                            <li><a href="pages/contact.html"
+                                    class="transition duration-300 hover:text-white">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-base text-white">Visit us</h3>
+                    <ul class="mt-5 space-y-4">
+                        <li class="flex gap-3"><i class="fa-solid fa-location-dot mt-1 text-primary-200"></i>Station
+                            Road, Bogura 5800, Bangladesh</li>
+                        <li class="flex gap-3"><i class="fa-solid fa-phone mt-1 text-primary-200"></i><span>Emergency
+                                +880 1700-000111<br>Serial +880 1700-000222</span></li>
+                        <li class="flex gap-3"><i
+                                class="fa-solid fa-envelope mt-1 text-primary-200"></i>info@shobujhospital.example</li>
+                        <li class="flex gap-3"><i class="fa-solid fa-clock mt-1 text-primary-200"></i><span>OPD Sat –
+                                Thu, 9:00 AM – 9:00 PM<br>Diagnostics Every day, 7:00 AM – 10:00 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-white/10">
+            <div
+                class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-between gap-3 py-6 text-xs sm:flex-row">
+                <p>&copy; 2026 Shobuj Hospital &amp; Diagnostic Center. All rights reserved.</p>
+                <div class="flex gap-5"><a href="pages/privacy.html"
+                        class="transition duration-300 hover:text-white">Privacy</a><a href="pages/terms.html"
+                        class="transition duration-300 hover:text-white">Terms</a></div>
+            </div>
+        </div>
+    </footer>
+    <nav aria-label="Quick actions"
+        class="fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-gray-200 bg-white lg:hidden"><a
+            href="tel:+8801700000111"
+            class="flex flex-col items-center gap-1 py-2.5 text-[11px] font-bold text-ink transition duration-300 hover:bg-primary-50"><span
+                class="text-lg text-red-600"><i class="fa-solid fa-phone-volume"></i></span>Emergency</a><a
+            href="pages/serial.html"
+            class="flex flex-col items-center gap-1 py-2.5 text-[11px] font-bold text-ink transition duration-300 hover:bg-primary-50"><span
+                class="text-lg text-primary-600"><i class="fa-solid fa-ticket"></i></span>Serial</a><a
+            href="pages/diagnostics.html"
+            class="flex flex-col items-center gap-1 py-2.5 text-[11px] font-bold text-ink transition duration-300 hover:bg-primary-50"><span
+                class="text-lg text-primary-600"><i class="fa-solid fa-vials"></i></span>Tests</a><a
+            href="pages/contact.html"
+            class="flex flex-col items-center gap-1 py-2.5 text-[11px] font-bold text-ink transition duration-300 hover:bg-primary-50"><span
+                class="text-lg text-primary-600"><i class="fa-solid fa-location-dot"></i></span>Directions</a></nav>
+    <button type="button" id="back-to-top" aria-label="Back to top"
+        class="fixed bottom-20 right-4 z-40 hidden size-11 place-items-center rounded-lg bg-primary-600 text-white transition duration-300 hover:bg-primary-700 lg:bottom-6"><i
+            class="fa-solid fa-arrow-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+    <script src="assets/js/preline.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

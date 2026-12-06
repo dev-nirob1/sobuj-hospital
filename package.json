@@ -1,0 +1,18 @@
+{
+  "name": "shobuj-hospital",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "copy:preline": "node -e \"require('fs').copyFileSync('node_modules/preline/dist/preline.js','assets/js/preline.js')\"",
+    "postinstall": "npm run copy:preline",
+    "dev": "npm run copy:preline && tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --watch",
+    "build": "npm run copy:preline && tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --minify"
+  },
+  "dependencies": {
+    "preline": "^3.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "tailwindcss": "^4.0.0"
+  }
+}
